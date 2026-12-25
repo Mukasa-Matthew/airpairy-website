@@ -112,12 +112,11 @@ figure { margin: 0; }
 .brand-mark {
   display: inline-flex; width: 34px; height: 34px;
   align-items: center; justify-content: center;
-  border-radius: 11px;
-  background: linear-gradient(145deg, #d1aa7e, var(--accent-dark));
-  color: #fff;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  border-radius: 9px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(18, 43, 73, 0.16);
 }
-.brand-mark svg { width: 19px; height: 19px; }
+.brand-mark svg, .brand-mark img { width: 34px; height: 34px; display: block; }
 .brand-name { font-family: var(--font-display); font-size: 1.2rem; font-weight: 800; letter-spacing: -0.02em; }
 .header-nav { display: none; }
 .header-nav a, .link-signin {
@@ -336,7 +335,7 @@ figure { margin: 0; }
 .mock-body { display: flex; }
 .mock-sidebar { display: none; width: 11.5rem; flex: none; padding: 1.1rem 0.85rem; border-right: 1px solid var(--line); background: #fbf9f5; }
 .mock-brand { display: flex; align-items: center; gap: 0.5rem; margin: 0 0.4rem 1.25rem; font: 800 0.95rem var(--font-display); }
-.mock-brand-mark { width: 20px; height: 20px; border-radius: 6px; background: linear-gradient(145deg, #d1aa7e, var(--accent-dark)); }
+.mock-brand-mark { width: 20px; height: 20px; border-radius: 6px; background: #122B49; }
 .mock-nav { padding: 0.45rem 0.6rem; margin-bottom: 0.15rem; border-radius: 8px; color: var(--muted); font-weight: 500; }
 .mock-nav.active { background: var(--accent-soft); color: var(--ink); font-weight: 600; }
 .mock-main { flex: 1; min-width: 0; padding: 1rem; }
