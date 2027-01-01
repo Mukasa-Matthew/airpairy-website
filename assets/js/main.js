@@ -95,7 +95,7 @@ window.matchMedia(DESKTOP).addEventListener("change", (e) => {
 function buildReveals() {
   if (reduced) return;
   mm.add("all", () => {
-    const groups = [".section-head", ".step", ".fcard", ".mock-figure", ".spoint", ".compare", ".faq-list details", ".cta-card"];
+    const groups = [".section-head", ".metric-cell", ".step", ".bcard", ".mock-figure", ".spoint", ".compare-wrap", ".faq-list details", ".cta-card"];
     groups.forEach((selector) => {
       const items = gsap.utils.toArray(selector);
       if (!items.length) return;
@@ -111,3 +111,130 @@ function buildReveals() {
 
 buildStory();
 buildReveals();
+
+// ---------- Interactive tabs (Solutions by Venue & Product Preview) ----------
+function wireTablist(tabSelector, panelSelector) {
+  const tabs = [...document.querySelectorAll(tabSelector)];
+  const panels = [...document.querySelectorAll(panelSelector)];
+  if (!tabs.length) return;
+  const activate = (tab) => {
+    const targetId = tab.getAttribute("aria-controls");
+    tabs.forEach((t) => t.setAttribute("aria-selected", String(t === tab)));
+    panels.forEach((p) => { p.hidden = p.id !== targetId; });
+  };
+  tabs.forEach((tab) => {
+    tab.addEventListener("click", () => activate(tab));
+    tab.addEventListener("keydown", (e) => {
+      const i = tabs.indexOf(tab);
+      if (e.key === "ArrowRight") { const next = tabs[(i + 1) % tabs.length]; next.focus(); activate(next); }
+      if (e.key === "ArrowLeft") { const prev = tabs[(i - 1 + tabs.length) % tabs.length]; prev.focus(); activate(prev); }
+    });
+  });
+}
+wireTablist(".venue-tab", ".venue-panel");
+wireTablist(".preview-tab", ".preview-pane");
+
+// ---------- Live Revenue Estimator (Multi-Country / Currency) ----------
+const countrySelect = document.getElementById("calc-country");
+const usersInput = document.getElementById("calc-users");
+const priceInput = document.getElementById("calc-price");
+if (usersInput && priceInput && countrySelect) {
+  const CURRENCIES = {
+    USD: { prefix: "$", decimals: 2, min: 0.5, max: 10, step: 0.5, def: 2 },
+    GBP: { prefix: "£", decimals: 2, min: 0.5, max: 8, step: 0.5, def: 2 },
+    EUR: { prefix: "€", decimals: 2, min: 0.5, max: 10, step: 0.5, def: 2 },
+    CAD: { prefix: "CA$", decimals: 2, min: 0.5, max: 12, step: 0.5, def: 2.5 },
+    AUD: { prefix: "A$", decimals: 2, min: 0.5, max: 12, step: 0.5, def: 3 },
+    UGX: { prefix: "UGX ", decimals: 0, min: 500, max: 20000, step: 500, def: 1500 },
+    KES: { prefix: "KES ", decimals: 0, min: 20, max: 1000, step: 20, def: 100 },
+    TZS: { prefix: "TZS ", decimals: 0, min: 500, max: 15000, step: 500, def: 1500 },
+    RWF: { prefix: "RWF ", decimals: 0, min: 200, max: 8000, step: 200, def: 500 },
+    NGN: { prefix: "₦", decimals: 0, min: 200, max: 10000, step: 200, def: 1000 },
+    ZAR: { prefix: "R", decimals: 0, min: 5, max: 150, step: 5, def: 25 },
+    GHS: { prefix: "₵", decimals: 0, min: 2, max: 100, step: 2, def: 15 },
+    INR: { prefix: "₹", decimals: 0, min: 10, max: 500, step: 10, def: 50 },
+    AED: { prefix: "AED ", decimals: 0, min: 2, max: 40, step: 2, def: 10 },
+  };
+  const usersOut = document.getElementById("calc-users-out");
+  const priceOut = document.getElementById("calc-price-out");
+  const priceScale = document.getElementById("calc-price-scale");
+  const monthlyOut = document.getElementById("calc-monthly");
+  const annualOut = document.getElementById("calc-annual");
+  const sessionsOut = document.getElementById("calc-sessions");
+
+  const fmtUnit = (n, cfg) => cfg.prefix + (cfg.decimals ? n.toFixed(cfg.decimals) : Math.round(n).toLocaleString("en-US"));
+  const fmtTotal = (n, cfg) => cfg.prefix + Math.round(n).toLocaleString("en-US");
+
+  const syncCurrency = () => {
+    const cfg = CURRENCIES[countrySelect.value] || CURRENCIES.USD;
+    priceInput.min = String(cfg.min);
+    priceInput.max = String(cfg.max);
+    priceInput.step = String(cfg.step);
+    priceInput.value = String(cfg.def);
+    if (priceScale) {
+      const q1 = cfg.min + (cfg.max - cfg.min) * 0.25;
+      const q2 = cfg.min + (cfg.max - cfg.min) * 0.5;
+      priceScale.innerHTML = [cfg.min, q1, q2, cfg.max].map((v) => `<span>${fmtUnit(v, cfg)}</span>`).join("");
+    }
+    updateCalc();
+  };
+
+  const updateCalc = () => {
+    const cfg = CURRENCIES[countrySelect.value] || CURRENCIES.USD;
+    const users = Number(usersInput.value);
+    const price = Number(priceInput.value);
+    const monthly = users * price * 30;
+    usersOut.textContent = `${users.toLocaleString("en-US")} users / day`;
+    priceOut.textContent = fmtUnit(price, cfg);
+    monthlyOut.textContent = fmtTotal(monthly, cfg);
+    annualOut.textContent = fmtTotal(monthly * 12, cfg);
+    sessionsOut.textContent = (users * 30).toLocaleString("en-US");
+  };
+
+  countrySelect.addEventListener("change", syncCurrency);
+  usersInput.addEventListener("input", updateCalc);
+  priceInput.addEventListener("input", updateCalc);
+  syncCurrency();
+}
+
+// ---------- Mobile Navigation Drawer ----------
+const menuToggle = document.getElementById("menu-toggle");
+const mobileNav = document.getElementById("mobile-nav");
+if (menuToggle && mobileNav) {
+  mobileNav.hidden = false;
+  const closeMenu = () => {
+    mobileNav.classList.remove("is-open");
+    menuToggle.setAttribute("aria-expanded", "false");
+  };
+  menuToggle.addEventListener("click", () => {
+    const open = !mobileNav.classList.contains("is-open");
+    mobileNav.classList.toggle("is-open", open);
+    menuToggle.setAttribute("aria-expanded", String(open));
+  });
+  mobileNav.querySelectorAll("a, button").forEach((el) => el.addEventListener("click", closeMenu));
+  window.addEventListener("keydown", (e) => { if (e.key === "Escape" && mobileNav.classList.contains("is-open")) closeMenu(); });
+}
+
+// ---------- Request a Demo Native Dialog ----------
+const demoDialog = document.getElementById("demo-dialog");
+const demoForm = document.getElementById("demo-form");
+if (demoDialog && demoForm) {
+  document.querySelectorAll("[data-open-demo]").forEach((btn) => {
+    btn.addEventListener("click", () => demoDialog.showModal());
+  });
+  const closeDemo = () => demoDialog.close();
+  document.getElementById("demo-close")?.addEventListener("click", closeDemo);
+  document.getElementById("demo-cancel")?.addEventListener("click", closeDemo);
+  demoDialog.addEventListener("click", (e) => {
+    if (e.target === demoDialog) closeDemo();
+  });
+  demoForm.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const name = (document.getElementById("demo-name")?.value || "").trim();
+    const venue = document.getElementById("demo-venue")?.value || "Commercial Hotspot";
+    const sites = document.getElementById("demo-sites")?.value || "1 site";
+    const text = `Hi AirPairy team, I'm ${name}. I'd like a live demo for ${venue} (${sites}).`;
+    window.open(`https://wa.me/15755157230?text=${encodeURIComponent(text)}`, "_blank", "noopener");
+    closeDemo();
+  });
+}
