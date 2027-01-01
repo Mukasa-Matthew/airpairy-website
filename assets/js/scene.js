@@ -96,7 +96,7 @@ function surfaceMaterials() {
 /** Model materials that keep their own setup but carry a teal tint: shift them to the AirPairy blues. */
 const RETINT = {
   "WAN Insert": { color: "#1D4ED8" },
-  "LED Signal": { emissive: "#F5C97B" },
+  "LED Signal": { emissive: "#5EEAD4" },
   "Aluminium": { color: "#8E9BAE" },
   "Trim": { color: "#A3B1C4" },
   "Tin Shield": { color: "#9AA5B4" },
@@ -111,9 +111,9 @@ function contactShadow() {
   canvas.width = canvas.height = size;
   const c = canvas.getContext("2d");
   const g = c.createRadialGradient(size / 2, size / 2, 0, size / 2, size / 2, size / 2);
-  g.addColorStop(0, "rgba(60,42,20,0.42)");
-  g.addColorStop(0.5, "rgba(60,42,20,0.18)");
-  g.addColorStop(1, "rgba(60,42,20,0)");
+  g.addColorStop(0, "rgba(11,31,54,0.34)");
+  g.addColorStop(0.5, "rgba(11,31,54,0.14)");
+  g.addColorStop(1, "rgba(11,31,54,0)");
   c.fillStyle = g;
   c.fillRect(0, 0, size, size);
   const tex = new THREE.CanvasTexture(canvas);
