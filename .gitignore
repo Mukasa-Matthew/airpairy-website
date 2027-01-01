@@ -16,6 +16,8 @@ venv/
 .venv/
 __pycache__/
 vendor/
+!assets/vendor/
+!assets/vendor/**
 .gradle/
 *.log
 .DS_Store
