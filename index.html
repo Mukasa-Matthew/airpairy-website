@@ -1,34 +1,29 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AirPairy | Cloud WiFi Billing &amp; Hotspot Management</title>
-  <meta name="description"
-    content="The operating system for paid WiFi. AirPairy powers branded captive portals, instant checkout, prepaid access codes, and remote router fleets for hotspots, hotels, hostels, cafés, and campuses.">
+  <title>AirPairy | Cloud WiFi Billing &amp; Fleet Control</title>
+  <meta name="description" content="The operating system for paid WiFi. Branded captive portals, instant checkout, and remote fleet control for hotspots, hotels, hostels, cafés, and campuses.">
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#122B49">
+  <meta name="theme-color" content="#0B1F36">
   <meta name="color-scheme" content="light">
   <link rel="canonical" href="https://airpairy.com/">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="AirPairy">
   <meta property="og:locale" content="en_US">
-  <meta property="og:title" content="AirPairy | Cloud WiFi Billing &amp; Hotspot Management">
-  <meta property="og:description"
-    content="The operating system for paid WiFi. Branded captive portals, instant checkout, and remote fleet control.">
+  <meta property="og:title" content="AirPairy | Cloud WiFi Billing &amp; Fleet Control">
+  <meta property="og:description" content="The operating system for paid WiFi. Branded captive portals, instant checkout, and remote fleet control.">
   <meta property="og:url" content="https://airpairy.com/">
   <meta property="og:image" content="https://airpairy.com/assets/img/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="AirPairy. Cloud WiFi billing and hotspot management.">
+  <meta property="og:image:alt" content="AirPairy. The operating system for paid WiFi.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="AirPairy | Cloud WiFi Billing &amp; Hotspot Management">
-  <meta name="twitter:description"
-    content="The operating system for paid WiFi. Branded captive portals, instant checkout, and remote fleet control.">
+  <meta name="twitter:title" content="AirPairy | Cloud WiFi Billing &amp; Fleet Control">
+  <meta name="twitter:description" content="The operating system for paid WiFi. Branded captive portals, instant checkout, and remote fleet control.">
   <meta name="twitter:image" content="https://airpairy.com/assets/img/og.png">
-  <meta name="twitter:image:alt" content="AirPairy. Cloud WiFi billing and hotspot management.">
 
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
@@ -37,7 +32,6 @@
   <link rel="preload" href="assets/fonts/manrope-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/site.css">
-  <!-- Decide on the 3D hero before first paint so the still render never flashes on desktop. -->
   <script>if (matchMedia("(min-width: 1024px)").matches && !(navigator.connection && navigator.connection.saveData)) document.documentElement.classList.add("js-3d");</script>
 
   <script type="application/ld+json">
@@ -59,24 +53,12 @@
         "operatingSystem": "Web",
         "url": "https://airpairy.com/",
         "publisher": { "@id": "https://airpairy.com/#org" },
-        "description": "Cloud WiFi billing, automated payments, prepaid access vouchers, and remote router fleet management for commercial venues and campuses."
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          { "@type": "Question", "name": "What do I need to get started?", "acceptedAnswer": { "@type": "Answer", "text": "A compatible hotspot router with an active internet connection and a payout account. AirPairy handles cloud authentication, payment processing, and your branded captive portal with zero servers to maintain." } },
-          { "@type": "Question", "name": "How do guests and customers pay?", "acceptedAnswer": { "@type": "Answer", "text": "Directly on your branded captive portal using instant digital and mobile payments, prepaid customer wallets, or printed access codes. Sessions activate automatically the moment payment clears." } },
-          { "@type": "Question", "name": "Do returning users have to log in again?", "acceptedAnswer": { "@type": "Answer", "text": "No. Devices reconnect automatically for the duration of their pass, and access time starts counting from first login rather than the time of purchase." } },
-          { "@type": "Question", "name": "Can I manage routers across multiple locations remotely?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Every router connects to AirPairy over an encrypted private tunnel, giving you live telemetry, configuration updates, and full remote management behind any firewall." } },
-          { "@type": "Question", "name": "How do payouts work?", "acceptedAnswer": { "@type": "Answer", "text": "All revenue settles into your AirPairy wallet with a complete transaction ledger. Withdraw to your verified payout accounts anytime, protected by one-time security verification." } },
-          { "@type": "Question", "name": "Which routers are supported?", "acceptedAnswer": { "@type": "Answer", "text": "AirPairy works with industry-standard commercial hotspot routers, from compact access points to high-capacity multi-building gateways. Provisioning takes one quick setup step." } }
-        ]
+        "description": "Cloud WiFi billing, automated payments, prepaid access vouchers, and remote router fleet management."
       }
     ]
   }
   </script>
 </head>
-
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
@@ -84,16 +66,17 @@
     <div class="header-inner">
       <a href="/" aria-label="AirPairy home" class="brand">
         <span class="brand-mark" aria-hidden="true">
-          <img src="assets/img/favicon.svg" alt="" width="34" height="34">
+          <img src="assets/img/favicon.svg" alt="" width="28" height="28">
         </span>
         <span class="brand-name">AirPairy</span>
       </a>
       <nav class="header-nav" aria-label="Primary">
         <a href="#features">Platform</a>
-        <a href="#solutions">Solutions</a>
-        <a href="#preview">Console</a>
+        <a href="#preview">Analytics</a>
+        <a href="#solutions">Venues</a>
+        <a href="#calculator">Estimator</a>
         <a href="#pricing">Pricing</a>
-        <a href="#faq">FAQ</a>
+        <a href="#faq">Support</a>
       </nav>
       <div class="header-actions">
         <a href="https://app.airpairy.com/login" class="link-signin">Sign in</a>
@@ -107,463 +90,222 @@
 
   <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden>
     <a href="#features">Platform</a>
-    <a href="#solutions">Solutions</a>
-    <a href="#preview">Console</a>
+    <a href="#preview">Analytics</a>
+    <a href="#solutions">Venues</a>
     <a href="#pricing">Pricing</a>
-    <a href="#faq">FAQ</a>
+    <a href="#faq">Support</a>
     <div class="mobile-nav-actions">
-      <a href="https://app.airpairy.com/login" class="btn btn-light btn-sm">Sign in</a>
+      <a href="https://app.airpairy.com/login" class="btn btn-outline btn-sm">Sign in</a>
       <a href="https://app.airpairy.com/login" class="btn btn-primary btn-sm">Get started</a>
     </div>
   </nav>
 
   <main id="main" tabindex="-1">
-    <!-- Hero. On large screens the 3D router assembles and explodes as the story scrolls.
-         On small screens, Save-Data or no WebGL, a crisp still render stands in. -->
+    <!-- Hero: Pure white hardware stage with 3D router scroll story -->
     <section id="story-track" aria-label="Introduction">
       <div class="sticky-viewport">
-        <div class="hero-glow" aria-hidden="true"></div>
-
         <div class="landing-stage" id="stage">
           <div class="stage-loader" id="stage-loader" role="status">
             <div class="spinner" aria-hidden="true"></div>
-            <p>Initializing hardware preview…</p>
+            <p>Loading hardware preview…</p>
           </div>
           <canvas id="scene" aria-hidden="true"></canvas>
-          <img class="stage-poster" src="assets/img/router-poster.webp" width="972" height="844"
-            alt="AirPairy cloud-managed router hardware" fetchpriority="high" decoding="async">
+          <img class="stage-poster" src="assets/img/router-poster.webp" width="972" height="844" alt="AirPairy cloud-managed router hardware" fetchpriority="high" decoding="async">
         </div>
 
         <div class="landing-copy">
           <div class="landing-text">
             <div data-story="hero" class="story-hero">
-              <p class="eyebrow eyebrow-pill"><span class="live-dot" aria-hidden="true"></span>Cloud-native WiFi
-                commerce</p>
+              <span class="kicker">AirPairy Cloud</span>
               <h1 class="landing-title">The operating system for paid WiFi.</h1>
-              <p class="landing-body">Branded captive portals, instant checkout, and remote fleet control for hotspots,
-                hotels, hostels, and campuses. Built to run unattended.</p>
+              <p class="landing-body">Branded captive portals, instant checkout, and remote fleet control for hotspots, hotels, hostels, and campuses. Engineered to run unattended.</p>
               <div class="hero-actions">
-                <a href="https://app.airpairy.com/login" class="btn btn-primary">
-                  Get started
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                    stroke-linejoin="round" class="icon-arrow" aria-hidden="true">
-                    <path d="M5 12h14" />
-                    <path d="m12 5 7 7-7 7" />
-                  </svg>
-                </a>
-                <button type="button" class="btn btn-light" data-open-demo>
-                  <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>
-                  Request a demo
-                </button>
+                <a href="https://app.airpairy.com/login" class="btn btn-primary">Get started</a>
+                <button type="button" class="cta-link" data-open-demo>Request a demo <span aria-hidden="true">›</span></button>
               </div>
-              <ul class="pay-chips" aria-label="Core platform capabilities">
-                <li><span class="dot dot-voucher" aria-hidden="true"></span>Instant digital payments</li>
-                <li><span class="dot dot-school" aria-hidden="true"></span>Prepaid access codes</li>
-                <li><span class="dot dot-mtn" aria-hidden="true"></span>Zero-touch cloud setup</li>
-              </ul>
             </div>
             <div data-story="0" class="story-slide" aria-hidden="true">
-              <p class="eyebrow"><span class="story-num">01</span> Provisioning</p>
+              <span class="kicker"><span class="story-num">01</span> Provisioning</span>
               <h2 class="landing-title">Deploy a router in minutes.</h2>
-              <p class="landing-body">Connect your router with a single setup command. AirPairy configures the hotspot, branded
-                captive portal, cloud authentication, and private security link automatically.</p>
+              <p class="landing-body">Connect your router with a single setup step. AirPairy configures the hotspot, branded login page, cloud authentication, and private security link automatically.</p>
             </div>
             <div data-story="1" class="story-slide" aria-hidden="true">
-              <p class="eyebrow"><span class="story-num">02</span> Monetization</p>
+              <span class="kicker"><span class="story-num">02</span> Monetization</span>
               <h2 class="landing-title">Seamless checkout on every device.</h2>
-              <p class="landing-body">Accept instant payments right on the login screen or issue prepaid voucher codes.
-                Access time begins at first login, so nothing is wasted beforehand.</p>
+              <p class="landing-body">Accept instant digital payments right on the login screen or issue prepaid voucher codes. Access time starts at first login, so nothing is wasted beforehand.</p>
             </div>
             <div data-story="2" class="story-slide" aria-hidden="true">
-              <p class="eyebrow"><span class="story-num">03</span> Visibility</p>
+              <span class="kicker"><span class="story-num">03</span> Visibility</span>
               <h2 class="landing-title">Every site, monitored live.</h2>
-              <p class="landing-body">Each router reports telemetry every two minutes so you always see uptime, active
-                sessions, bandwidth, and revenue across every location.</p>
+              <p class="landing-body">Each router reports live health every two minutes so you always see uptime, active sessions, bandwidth, and revenue across every location.</p>
             </div>
           </div>
         </div>
 
-        <div class="story-progress" aria-hidden="true">
-          <span></span><span></span><span></span>
-        </div>
-        <div class="scroll-cue" aria-hidden="true">
-          <span class="scroll-cue-line"></span>
-          Scroll to explore
-        </div>
+        <div class="story-progress" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="scroll-cue" aria-hidden="true"><span class="scroll-cue-line"></span>Scroll to explore</div>
       </div>
     </section>
 
-    <div class="trust-strip" aria-label="Platform infrastructure">
+    <!-- Deep Navy Monumental Statement + Dell Precision Metrics -->
+    <section class="statement-band" aria-labelledby="statement-title">
       <div class="container">
-        <ul class="trust-items">
-          <li class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 12h.01M10 12h.01"/></svg>Zero-Touch Provisioning</li>
-          <li class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>End-to-End Encrypted Tunnels</li>
-          <li class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/></svg>Instant Cloud Authentication</li>
-          <li class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>Fiber, Satellite &amp; 5G Ready</li>
-          <li class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>99.9% Cloud Uptime</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="metrics-band" aria-label="Platform highlights">
-      <div class="container">
-        <ul class="metrics-grid">
-          <li class="metric-cell">
-            <span class="metric-val">1 step</span>
-            <span class="metric-label">Zero-touch automated router provisioning</span>
+        <div class="statement-head">
+          <span class="kicker">Built for scale</span>
+          <h2 id="statement-title">One console. Every location.</h2>
+          <p>Zero dedicated servers to host and zero local software to maintain. Manage a single venue or hundreds of sites with complete clarity.</p>
+        </div>
+        <ul class="precision-metrics">
+          <li class="precision-cell">
+            <span class="precision-val">1 step</span>
+            <span class="precision-label">Zero-touch router provisioning</span>
           </li>
-          <li class="metric-cell">
-            <span class="metric-val">2 min</span>
-            <span class="metric-label">Live router telemetry &amp; uptime heartbeat</span>
+          <li class="precision-cell">
+            <span class="precision-val">2 min</span>
+            <span class="precision-label">Live fleet health heartbeat</span>
           </li>
-          <li class="metric-cell">
-            <span class="metric-val">24/7</span>
-            <span class="metric-label">Automated portal checkout &amp; instant access</span>
+          <li class="precision-cell">
+            <span class="precision-val">99.9%</span>
+            <span class="precision-label">Cloud platform uptime</span>
           </li>
-          <li class="metric-cell">
-            <span class="metric-val">18+ modules</span>
-            <span class="metric-label">Expandable Feature Store built for scale</span>
+          <li class="precision-cell">
+            <span class="precision-val">24/7</span>
+            <span class="precision-label">Automated portal checkout</span>
           </li>
         </ul>
       </div>
-    </div>
+    </section>
 
-    <section id="how" class="section" aria-labelledby="how-title">
+    <!-- Apple-style 2-Up Full-Bleed Showcase Grid -->
+    <section id="features" class="promo-section" aria-label="Platform capabilities">
+      <div class="promo-grid">
+        <article class="promo-tile">
+          <div class="promo-copy">
+            <span class="kicker">Monetization</span>
+            <h3>Instant checkout on the login screen.</h3>
+            <p>Guests pick an access tier, complete payment in seconds, and go online automatically. Returning devices reconnect seamlessly while their session remains active.</p>
+            <a href="https://app.airpairy.com/login" class="cta-link">Launch your portal <span aria-hidden="true">›</span></a>
+          </div>
+          <div class="tile-visual" aria-hidden="true">
+            <div class="mini-rows">
+              <div class="mini-row"><span>3-Hour Access</span><strong data-sample-tier="small">$1.00</strong></div>
+              <div class="mini-row"><span>24-Hour Pass</span><strong class="accent" data-sample-tier="medium">$2.50</strong></div>
+              <div class="mini-row"><span>Weekly Unlimited</span><strong data-sample-tier="large">$9.00</strong></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="promo-tile promo-tile-navy">
+          <div class="promo-copy">
+            <span class="kicker">Fleet Control</span>
+            <h3>Remote management, locked down.</h3>
+            <p>Every router maintains a dedicated encrypted tunnel with zero open ports. Inspect live throughput, adjust bandwidth limits, and resolve issues from any browser.</p>
+            <button type="button" class="cta-link cta-link-light" data-open-demo>See how it works <span aria-hidden="true">›</span></button>
+          </div>
+          <div class="tile-visual" aria-hidden="true">
+            <div class="mini-rows">
+              <div class="mini-row"><span>Fleet status</span><strong class="accent">6 / 6 Online</strong></div>
+              <div class="mini-row"><span>Peak throughput</span><strong>412 Mbps</strong></div>
+              <div class="mini-row"><span>Open ports required</span><strong>0</strong></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="promo-tile promo-tile-navy-2">
+          <div class="promo-copy">
+            <span class="kicker">Modular Platform</span>
+            <h3>Expand only when you are ready.</h3>
+            <p>Keep your workspace clean from day one. Activate loyalty rewards, prepaid customer wallets, smart bandwidth control, or monthly broadband billing from the Feature Store anytime.</p>
+            <a href="#pricing" class="cta-link cta-link-light">Explore plans <span aria-hidden="true">›</span></a>
+          </div>
+          <div class="tile-visual" aria-hidden="true">
+            <div class="mini-rows">
+              <div class="mini-row"><span>Loyalty &amp; Prepaid Wallets</span><strong class="accent">1-tap activate</strong></div>
+              <div class="mini-row"><span>Smart Bandwidth Control</span><strong class="accent">1-tap activate</strong></div>
+              <div class="mini-row"><span>Monthly Home &amp; Office Billing</span><strong class="accent">1-tap activate</strong></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="promo-tile">
+          <div class="promo-copy">
+            <span class="kicker">Treasury &amp; Ledger</span>
+            <h3>Protected wallet and audit trail.</h3>
+            <p>Every payment settles into one clean ledger with verified payout destinations, cooldown safeguards, one-time verification codes, and instant PDF/CSV exports.</p>
+            <a href="#preview" class="cta-link">View analytics <span aria-hidden="true">›</span></a>
+          </div>
+          <div class="tile-visual" aria-hidden="true">
+            <div class="mini-rows">
+              <div class="mini-row"><span>Available balance</span><strong class="accent" data-sample-balance>$4,820.00</strong></div>
+              <div class="mini-row"><span>Payout protection</span><strong>OTP + Verified</strong></div>
+              <div class="mini-row"><span>Financial exports</span><strong>PDF &amp; CSV</strong></div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Clean Editorial 3-Step Launch Strip -->
+    <section class="section section-slate" aria-labelledby="launch-title">
       <div class="container">
         <header class="section-head">
-          <p class="eyebrow">How it works</p>
-          <h2 id="how-title" class="section-title">Live in minutes, not weeks.</h2>
-          <p class="section-body">No dedicated servers to host and no local software to maintain. Connect your router to
-            AirPairy and launch a branded, paying network today.</p>
+          <span class="kicker">How it works</span>
+          <h2 id="launch-title" class="section-title">Live in three steps.</h2>
         </header>
-        <ol class="steps">
-          <li class="step">
-            <span class="step-num" aria-hidden="true">1</span>
-            <h3>Link your router</h3>
-            <p>Generate a secure setup link in your console and link your router in seconds. AirPairy configures the
-              hotspot, captive portal, and encrypted cloud link automatically.</p>
+        <ol class="launch-steps">
+          <li class="launch-step">
+            <span class="launch-num" aria-hidden="true">01</span>
+            <h3>Connect</h3>
+            <p>Link your commercial router with a single setup step. AirPairy provisions your branded login page and encrypted cloud tunnel automatically.</p>
           </li>
-          <li class="step">
-            <span class="step-num" aria-hidden="true">2</span>
-            <h3>Configure access plans</h3>
-            <p>Create hourly, daily, weekend, or monthly tiers with custom pricing, speed limits, and device caps for
-              online checkout or printed voucher distribution.</p>
+          <li class="launch-step">
+            <span class="launch-num" aria-hidden="true">02</span>
+            <h3>Configure</h3>
+            <p>Create hourly, daily, weekly, or monthly access plans with custom speeds, device caps, and optional bulk voucher sheets.</p>
           </li>
-          <li class="step">
-            <span class="step-num" aria-hidden="true">3</span>
-            <h3>Collect &amp; scale</h3>
-            <p>Guests connect the instant payment confirms. Monitor live revenue and bandwidth per location, and settle
-              earnings to your verified payout account anytime.</p>
+          <li class="launch-step">
+            <span class="launch-num" aria-hidden="true">03</span>
+            <h3>Collect</h3>
+            <p>Guests pay directly on the login screen and connect immediately. Track live revenue per location and withdraw anytime.</p>
           </li>
         </ol>
       </div>
     </section>
 
-    <section id="features" class="section section-white" aria-labelledby="features-title">
-      <div class="container">
-        <header class="section-head">
-          <p class="eyebrow">Platform</p>
-          <h2 id="features-title" class="section-title">Infrastructure-grade WiFi billing, simplified.</h2>
-          <p class="section-body">Start with fast payments, cloud authentication, and remote fleet management. Enable
-            advanced growth modules from the AirPairy Feature Store whenever your network grows.</p>
-        </header>
-
-        <ul class="bento-grid">
-          <li class="bcard bcard-wide">
-            <div>
-              <div class="bcard-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="5" y="2" width="14" height="20" rx="2" />
-                  <path d="M12 18h.01" />
-                </svg></div>
-              <h3>Frictionless captive portal checkout</h3>
-              <p>Guests pick a plan, complete payment right on your branded login screen, and go online automatically
-                with zero manual steps. Returning devices reconnect seamlessly while their session remains active.</p>
-            </div>
-            <div class="mini-checkout" aria-hidden="true">
-              <div class="mini-pkg"><span>3 Hours</span><strong>$1.00</strong></div>
-              <div class="mini-pkg is-best"><span>24 Hours · Popular</span><strong>$2.50</strong></div>
-              <div class="mini-pkg"><span>Weekly Pass</span><strong>$9.00</strong></div>
-            </div>
-          </li>
-
-          <li class="bcard">
-            <div>
-              <div class="bcard-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M3 9h18v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9Z" />
-                  <path d="m3 9 2.45-4.9A2 2 0 0 1 7.24 3h9.52a2 2 0 0 1 1.8 1.1L21 9" />
-                  <path d="M12 3v6" />
-                </svg></div>
-              <h3>AirPairy Feature Store</h3>
-              <p>Keep your workspace focused and activate only the capabilities you need, including Loyalty &amp; Referrals,
-                Prepaid Wallets, Smart Bandwidth Control, and Multi-ISP Failover.</p>
-            </div>
-            <div class="bcard-tags">
-              <span class="bcard-tag">Loyalty &amp; Referrals</span>
-              <span class="bcard-tag">Prepaid Wallets</span>
-              <span class="bcard-tag">Multi-ISP Failover</span>
-            </div>
-          </li>
-
-          <li class="bcard">
-            <div>
-              <div class="bcard-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="2" y="4" width="20" height="14" rx="2" />
-                  <path d="M8 22h8" />
-                  <path d="M12 18v4" />
-                  <path d="m9 9 2 2-2 2" />
-                </svg></div>
-              <h3>Zero-touch remote fleet management</h3>
-              <p>Inspect live router health, bandwidth, and active sessions, or manage settings straight from your browser
-                over a private encrypted link with no static IP or port forwarding needed.</p>
-            </div>
-          </li>
-
-          <li class="bcard bcard-wide bcard-navy">
-            <div>
-              <div class="bcard-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M3 21h18" />
-                  <path d="M5 21V7l8-4v18" />
-                  <path d="M19 21V11l-6-4" />
-                  <path d="M9 9v.01" />
-                  <path d="M9 12v.01" />
-                  <path d="M9 15v.01" />
-                  <path d="M9 18v.01" />
-                </svg></div>
-              <h3>Engineered for every connected venue</h3>
-              <p>Whether you run commercial hotspots, hospitality properties, student residences, cafés, or full
-                institutional campuses, AirPairy adapts to your deployment with custom branding, flexible billing
-                models, and unified multi-site control.</p>
-            </div>
-            <div class="bcard-tags">
-              <span class="bcard-tag">Commercial Hotspots</span>
-              <span class="bcard-tag">Hotels &amp; Hospitality</span>
-              <span class="bcard-tag">Hostels &amp; Apartments</span>
-              <span class="bcard-tag">Cafés &amp; Lounges</span>
-              <span class="bcard-tag">Schools &amp; Campuses</span>
-            </div>
-          </li>
-
-          <li class="bcard">
-            <div>
-              <div class="bcard-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path
-                    d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z" />
-                  <path d="M13 5v2" />
-                  <path d="M13 17v2" />
-                  <path d="M13 11v2" />
-                </svg></div>
-              <h3>Bulk prepaid access codes</h3>
-              <p>Generate and print batches of up to 1,000 vouchers for front desks, retail counters, and resellers.
-                Every pass activates on first login.</p>
-            </div>
-          </li>
-
-          <li class="bcard">
-            <div>
-              <div class="bcard-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path
-                    d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1" />
-                  <path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4" />
-                </svg></div>
-              <h3>Protected wallet &amp; automated ledger</h3>
-              <p>Every transaction settles into a unified business wallet with verified payout destinations, cooldown
-                safeguards, and OTP-confirmed withdrawals.</p>
-            </div>
-          </li>
-
-          <li class="bcard">
-            <div>
-              <div class="bcard-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M3 3v18h18" />
-                  <path d="m7 15 4-4 4 3 5-6" />
-                </svg></div>
-              <h3>Real-time revenue &amp; bandwidth analytics</h3>
-              <p>Track revenue per site, measure retention and ARPU, spot heavy bandwidth consumers live, and export
-                audit-ready PDF and CSV financial reports.</p>
-            </div>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="solutions" class="section" aria-labelledby="solutions-title">
-      <div class="container">
-        <header class="section-head">
-          <p class="eyebrow">Solutions by venue</p>
-          <h2 id="solutions-title" class="section-title">One platform, tailored to every property.</h2>
-          <p class="section-body">Select your venue type to see how operators deploy AirPairy across single sites and nationwide fleets.</p>
-        </header>
-
-        <div class="venue-tabs" role="tablist" aria-label="Venue types">
-          <button type="button" class="venue-tab" role="tab" id="vtab-hotspots" aria-selected="true" aria-controls="vpanel-hotspots">Commercial Hotspots</button>
-          <button type="button" class="venue-tab" role="tab" id="vtab-hotels" aria-selected="false" aria-controls="vpanel-hotels">Hotels &amp; Hospitality</button>
-          <button type="button" class="venue-tab" role="tab" id="vtab-hostels" aria-selected="false" aria-controls="vpanel-hostels">Hostels &amp; Apartments</button>
-          <button type="button" class="venue-tab" role="tab" id="vtab-cafes" aria-selected="false" aria-controls="vpanel-cafes">Cafés &amp; Retail</button>
-          <button type="button" class="venue-tab" role="tab" id="vtab-schools" aria-selected="false" aria-controls="vpanel-schools">Schools &amp; Campuses</button>
-        </div>
-
-        <div id="vpanel-hotspots" class="venue-panel" role="tabpanel" aria-labelledby="vtab-hotspots">
-          <div class="venue-copy">
-            <h3>High-volume public WiFi that runs on autopilot</h3>
-            <p>Launch pay-as-you-go internet across commercial centres, transit hubs, and neighborhoods with zero on-site staff.</p>
-            <ul class="venue-list">
-              <li><span class="venue-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 13 4 4L19 7"/></svg></span>Instant mobile &amp; digital checkout plus printable voucher batches</li>
-              <li><span class="venue-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 13 4 4L19 7"/></svg></span>Smart Fair-Usage throttling keeps links fast for every paying buyer</li>
-              <li><span class="venue-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 13 4 4L19 7"/></svg></span>Multi-site roaming lets customers stay connected across all your branches</li>
-            </ul>
-          </div>
-          <div class="venue-card">
-            <div>
-              <span class="venue-card-label">Built for scale</span>
-              <div class="venue-card-stat">1 to 500+ sites</div>
-              <p class="venue-card-desc">Track per-router revenue, uptime, and heavy downloaders live from one browser tab.</p>
-            </div>
-            <div class="venue-card-tags"><span>Auto-reconnect</span><span>Loyalty streaks</span><span>Multi-ISP failover</span></div>
-          </div>
-        </div>
-
-        <div id="vpanel-hotels" class="venue-panel" role="tabpanel" aria-labelledby="vtab-hotels" hidden>
-          <div class="venue-copy">
-            <h3>Branded guest WiFi worthy of your property</h3>
-            <p>Deliver a fast, cohesive login experience for hotel guests, conference attendees, and day visitors.</p>
-            <ul class="venue-list">
-              <li><span class="venue-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 13 4 4L19 7"/></svg></span>Tiered speeds: complimentary lobby browsing + paid high-speed room upgrades</li>
-              <li><span class="venue-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 13 4 4L19 7"/></svg></span>Front-desk voucher printing for check-in desks and conference halls</li>
-              <li><span class="venue-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 13 4 4L19 7"/></svg></span>Custom logo, brand colors, and live property announcements on the login screen</li>
-            </ul>
-          </div>
-          <div class="venue-card">
-            <div>
-              <span class="venue-card-label">Hospitality ready</span>
-              <div class="venue-card-stat">Zero IT headaches</div>
-              <p class="venue-card-desc">Guests connect seamlessly on phones and laptops with QR device handoff.</p>
-            </div>
-            <div class="venue-card-tags"><span>Branded portal</span><span>Device limits</span><span>Conference passes</span></div>
-          </div>
-        </div>
-
-        <div id="vpanel-hostels" class="venue-panel" role="tabpanel" aria-labelledby="vtab-hostels" hidden>
-          <div class="venue-copy">
-            <h3>Predictable recurring revenue from every resident</h3>
-            <p>Replace shared WiFi passwords that get leaked on day one with individual, device-locked resident plans.</p>
-            <ul class="venue-list">
-              <li><span class="venue-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 13 4 4L19 7"/></svg></span>Roommate Group Passes let 2–5 residents split a weekly or monthly bundle</li>
-              <li><span class="venue-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 13 4 4L19 7"/></svg></span>Prepaid Customer Wallets enable 1-tap renewals without payment friction</li>
-              <li><span class="venue-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 13 4 4L19 7"/></svg></span>Automatic bandwidth protection prevents one heavy user from slowing the building</li>
-            </ul>
-          </div>
-          <div class="venue-card">
-            <div>
-              <span class="venue-card-label">Higher order value</span>
-              <div class="venue-card-stat">Weekly &amp; Monthly</div>
-              <p class="venue-card-desc">Turn one-off daily buyers into loyal recurring residents with built-in wallets and VIP tiers.</p>
-            </div>
-            <div class="venue-card-tags"><span>Group passes</span><span>Prepaid wallets</span><span>VIP club</span></div>
-          </div>
-        </div>
-
-        <div id="vpanel-cafes" class="venue-panel" role="tabpanel" aria-labelledby="vtab-cafes" hidden>
-          <div class="venue-copy">
-            <h3>Fast, controlled WiFi that keeps tables turning</h3>
-            <p>Offer a smooth complimentary trial to welcome visitors, then seamlessly upsell high-speed work passes.</p>
-            <ul class="venue-list">
-              <li><span class="venue-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 13 4 4L19 7"/></svg></span>15-minute free taste locked strictly to 1 per device with 1-tap paid upgrade</li>
-              <li><span class="venue-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 13 4 4L19 7"/></svg></span>Happy-Hour &amp; off-peak pricing to fill quiet hours and monetize idle bandwidth</li>
-              <li><span class="venue-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 13 4 4L19 7"/></svg></span>Clean walk-in counter voucher tracking reconciled right inside your reports</li>
-            </ul>
-          </div>
-          <div class="venue-card">
-            <div>
-              <span class="venue-card-label">Smart conversion</span>
-              <div class="venue-card-stat">Try → Upgrade</div>
-              <p class="venue-card-desc">Welcome every guest with a branded portal and convert remote workers into paying pass holders.</p>
-            </div>
-            <div class="venue-card-tags"><span>Free trial</span><span>Happy-Hour plans</span><span>Branded splash</span></div>
-          </div>
-        </div>
-
-        <div id="vpanel-schools" class="venue-panel" role="tabpanel" aria-labelledby="vtab-schools" hidden>
-          <div class="venue-copy">
-            <h3>Structured, reliable connectivity for modern campuses</h3>
-            <p>Manage high-density academic and residential networks with clear bandwidth visibility and dependable uptime.</p>
-            <ul class="venue-list">
-              <li><span class="venue-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 13 4 4L19 7"/></svg></span>Centralized multi-building router management and live session monitoring</li>
-              <li><span class="venue-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 13 4 4L19 7"/></svg></span>Fair-usage bandwidth controls built for hundreds of simultaneous devices</li>
-              <li><span class="venue-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 13 4 4L19 7"/></svg></span>Flexible access models for residents, visitors, and campus events</li>
-            </ul>
-          </div>
-          <div class="venue-card">
-            <div>
-              <span class="venue-card-label">High-density ready</span>
-              <div class="venue-card-stat">TB-scale analytics</div>
-              <p class="venue-card-desc">Monitor bandwidth across every building and keep campus connectivity fast during peak hours.</p>
-            </div>
-            <div class="venue-card-tags"><span>Multi-building</span><span>Smart Bandwidth Control</span><span>Live diagnostics</span></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="preview" class="section section-white" aria-labelledby="preview-title">
+    <!-- Full-Width Product Preview -->
+    <section id="preview" class="section" aria-labelledby="preview-title">
       <div class="container">
         <header class="section-head section-head-center">
-          <p class="eyebrow">Product preview</p>
-          <h2 id="preview-title" class="section-title">Built for operators. Effortless for guests.</h2>
-          <p class="section-body">Switch between the owner cloud console and the branded captive portal your customers see on their phones.</p>
+          <span class="kicker">Product preview</span>
+          <h2 id="preview-title" class="section-title">Clarity at every scale.</h2>
+          <p class="section-body">Switch between real-time network analytics and the branded captive portal your guests see on their phones.</p>
         </header>
 
-        <div class="preview-switch-wrap">
-          <div class="preview-switch" role="tablist" aria-label="Product preview view">
-            <button type="button" class="preview-tab" role="tab" id="ptab-console" aria-selected="true" aria-controls="ppane-console">Owner Cloud Console</button>
-            <button type="button" class="preview-tab" role="tab" id="ptab-portal" aria-selected="false" aria-controls="ppane-portal">Guest Login Portal</button>
-          </div>
+        <div class="line-tabs" role="tablist" aria-label="Product preview view">
+          <button type="button" class="line-tab preview-tab" role="tab" id="ptab-console" aria-selected="true" aria-controls="ppane-console">Network &amp; Wallet Analytics</button>
+          <button type="button" class="line-tab preview-tab" role="tab" id="ptab-portal" aria-selected="false" aria-controls="ppane-portal">Guest Login Portal</button>
         </div>
 
         <div id="ppane-console" class="preview-pane" role="tabpanel" aria-labelledby="ptab-console">
-        <figure class="mock-figure">
-          <div class="mock-browser" role="img"
-            aria-label="Example of the AirPairy network and bandwidth analytics view showing total data consumed, download and upload split, peak throughput, wallet balance, daily bandwidth chart, and top locations.">
-            <div class="mock-chrome" aria-hidden="true">
-              <span></span><span></span><span></span>
-              <div class="mock-url">app.airpairy.com/analytics</div>
-            </div>
-            <div class="mock-body" aria-hidden="true">
-              <div class="mock-main">
+          <figure class="mock-figure">
+            <div class="mock-browser" role="img" aria-label="Example of AirPairy network and bandwidth analytics showing total data consumed, peak throughput, wallet balance, daily bandwidth chart, and top locations.">
+              <div class="mock-chrome" aria-hidden="true">
+                <span></span><span></span><span></span>
+                <div class="mock-url">app.airpairy.com/analytics</div>
+              </div>
+              <div class="mock-main" aria-hidden="true">
                 <div class="mock-topline">
                   <div>
                     <div class="mock-h">Network &amp; Bandwidth Analytics</div>
-                    <div class="mock-sub">All locations · Last 30 days · Live telemetry</div>
+                    <div class="mock-sub">All locations · Last 30 days</div>
                   </div>
-                  <div class="mock-badge-live">All sites online</div>
+                  <div class="mock-status">All sites online</div>
                 </div>
                 <div class="mock-stats">
-                  <div class="mock-stat">
-                    <p>Total bandwidth</p>
-                    <strong>12.24 TB</strong>
-                    <em>+18% vs last month</em>
-                  </div>
-                  <div class="mock-stat">
-                    <p>Download / Upload</p>
-                    <strong>10.89 / 1.35 TB</strong>
-                    <em>Healthy ratio</em>
-                  </div>
-                  <div class="mock-stat">
-                    <p>Peak throughput</p>
-                    <strong>412 Mbps</strong>
-                    <em>Zero congestion</em>
-                  </div>
-                  <div class="mock-stat">
-                    <p>Wallet balance</p>
-                    <strong>$4,820.00</strong>
-                    <em>Ready for payout</em>
-                  </div>
+                  <div class="mock-stat"><p>Total bandwidth</p><strong>12.24 TB</strong><em>+18% vs last month</em></div>
+                  <div class="mock-stat"><p>Download / Upload</p><strong>10.89 / 1.35 TB</strong><em>Balanced traffic</em></div>
+                  <div class="mock-stat"><p>Peak throughput</p><strong>412 Mbps</strong><em>Zero congestion</em></div>
+                  <div class="mock-stat"><p>Wallet balance</p><strong data-sample-balance>$4,820.00</strong><em>Ready for payout</em></div>
                 </div>
                 <div class="mock-panels">
                   <div class="mock-chart">
@@ -580,17 +322,16 @@
                   </div>
                   <div class="mock-list">
                     <div class="mock-panel-title">Bandwidth by location</div>
-                    <div class="mock-pay"><span class="dot dot-voucher"></span><b>North Wing</b><i>4.12 TB</i></div>
-                    <div class="mock-pay"><span class="dot dot-school"></span><b>Main Lobby</b><i>3.48 TB</i></div>
-                    <div class="mock-pay"><span class="dot dot-mtn"></span><b>East Residences</b><i>2.91 TB</i></div>
-                    <div class="mock-pay"><span class="dot dot-voucher"></span><b>West Lounge</b><i>1.73 TB</i></div>
+                    <div class="mock-pay"><b>North Wing</b><i>4.12 TB</i></div>
+                    <div class="mock-pay"><b>Main Lobby</b><i>3.48 TB</i></div>
+                    <div class="mock-pay"><b>East Residences</b><i>2.91 TB</i></div>
+                    <div class="mock-pay"><b>West Lounge</b><i>1.73 TB</i></div>
                   </div>
                 </div>
               </div>
             </div>
-          </div>
-          <figcaption>Illustrative preview of AirPairy network &amp; wallet analytics.</figcaption>
-        </figure>
+            <figcaption>Illustrative preview of AirPairy network and wallet analytics.</figcaption>
+          </figure>
         </div>
 
         <div id="ppane-portal" class="preview-pane" role="tabpanel" aria-labelledby="ptab-portal" hidden>
@@ -601,29 +342,29 @@
                 <span>High-speed internet · Instant access</span>
               </div>
               <div class="phone-body">
-                <div class="phone-plan">
+                <button type="button" class="phone-plan" data-phone-plan="small" aria-pressed="false">
                   <div><b>3 Hours</b><small>Up to 10 Mbps · 1 device</small></div>
-                  <strong>$1.00</strong>
-                </div>
-                <div class="phone-plan is-selected">
-                  <div><b>24 Hours · Most popular</b><small>Up to 15 Mbps · Auto-reconnect</small></div>
-                  <strong>$2.50</strong>
-                </div>
-                <div class="phone-plan">
+                  <strong data-sample-tier="small">$1.00</strong>
+                </button>
+                <button type="button" class="phone-plan is-selected" data-phone-plan="medium" aria-pressed="true">
+                  <div><b>24 Hours</b><small>Up to 15 Mbps · Auto-reconnect</small></div>
+                  <strong data-sample-tier="medium">$2.50</strong>
+                </button>
+                <button type="button" class="phone-plan" data-phone-plan="large" aria-pressed="false">
                   <div><b>Weekly Pass</b><small>7 days · 2 devices</small></div>
-                  <strong>$9.00</strong>
-                </div>
-                <div class="phone-cta">Pay &amp; Connect Instantly</div>
-                <div class="phone-note">Already have a voucher code? Sign in →</div>
+                  <strong data-sample-tier="large">$9.00</strong>
+                </button>
+                <div class="phone-cta" id="phone-cta">Pay $2.50 &amp; Connect</div>
+                <div class="phone-note">Already have a voucher code? Sign in</div>
               </div>
             </div>
             <div class="portal-points">
-              <h3>A branded checkout experience that converts</h3>
-              <p>Every router automatically serves your custom logo, brand colors, multi-language switcher, and highlighted best-value plans with zero HTML editing.</p>
-              <ul class="venue-list">
-                <li><span class="venue-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 13 4 4L19 7"/></svg></span>Instant digital payment approval or 1-tap voucher entry</li>
-                <li><span class="venue-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 13 4 4L19 7"/></svg></span>Live announcement banner &amp; clean maintenance screen from your dashboard</li>
-                <li><span class="venue-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 13 4 4L19 7"/></svg></span>Installable "My WiFi" home-screen app for returning customers</li>
+              <h3>A branded checkout experience that converts.</h3>
+              <p>Every location automatically serves your logo, brand colors, multi-language switcher, and highlighted best-value plans with zero HTML editing.</p>
+              <ul class="clean-list">
+                <li>Instant digital payment approval or single-tap voucher entry</li>
+                <li>Live announcement notices and clean maintenance screens from your console</li>
+                <li>Installable home-screen web app for returning customers</li>
               </ul>
             </div>
           </div>
@@ -631,19 +372,137 @@
       </div>
     </section>
 
+    <!-- Solutions by Venue -->
+    <section id="solutions" class="section section-slate" aria-labelledby="solutions-title">
+      <div class="container">
+        <header class="section-head">
+          <span class="kicker">Venues</span>
+          <h2 id="solutions-title" class="section-title">Designed for every connected property.</h2>
+          <p class="section-body">From neighborhood hotspots to multi-building hospitality and campus networks, AirPairy adapts to your deployment.</p>
+        </header>
+
+        <div class="line-tabs line-tabs-left" role="tablist" aria-label="Venue types">
+          <button type="button" class="line-tab venue-tab" role="tab" id="vtab-hotspots" aria-selected="true" aria-controls="vpanel-hotspots">Commercial Hotspots</button>
+          <button type="button" class="line-tab venue-tab" role="tab" id="vtab-hotels" aria-selected="false" aria-controls="vpanel-hotels">Hotels &amp; Hospitality</button>
+          <button type="button" class="line-tab venue-tab" role="tab" id="vtab-hostels" aria-selected="false" aria-controls="vpanel-hostels">Hostels &amp; Apartments</button>
+          <button type="button" class="line-tab venue-tab" role="tab" id="vtab-cafes" aria-selected="false" aria-controls="vpanel-cafes">Cafés &amp; Retail</button>
+          <button type="button" class="line-tab venue-tab" role="tab" id="vtab-schools" aria-selected="false" aria-controls="vpanel-schools">Schools &amp; Campuses</button>
+        </div>
+
+        <div id="vpanel-hotspots" class="venue-panel" role="tabpanel" aria-labelledby="vtab-hotspots">
+          <div class="venue-copy">
+            <h3>High-volume public WiFi that runs on autopilot.</h3>
+            <p>Launch pay-as-you-go internet across commercial centres, transit hubs, and residential neighborhoods with zero on-site staff.</p>
+            <ul class="clean-list">
+              <li>Instant digital checkout alongside printable bulk voucher sheets</li>
+              <li>Smart fair-usage bandwidth control keeps speeds fast for every buyer</li>
+              <li>Cross-site roaming lets customers stay connected across all your locations</li>
+            </ul>
+          </div>
+          <div class="venue-card">
+            <div>
+              <span class="venue-card-label">Built for scale</span>
+              <div class="venue-card-stat">1 to 500+ sites</div>
+              <p class="venue-card-desc">Track per-router revenue, live uptime, and heavy bandwidth consumers from one browser tab.</p>
+            </div>
+            <div class="venue-card-meta">Auto-reconnect · Loyalty streaks · Multi-ISP failover</div>
+          </div>
+        </div>
+
+        <div id="vpanel-hotels" class="venue-panel" role="tabpanel" aria-labelledby="vtab-hotels" hidden>
+          <div class="venue-copy">
+            <h3>Branded guest WiFi worthy of your property.</h3>
+            <p>Deliver a cohesive, high-speed login experience for hotel guests, conference attendees, and day visitors.</p>
+            <ul class="clean-list">
+              <li>Complimentary lobby access paired with paid high-speed room tiers</li>
+              <li>Front-desk voucher printing for check-in counters and event halls</li>
+              <li>Custom logo, property colors, and live guest announcements</li>
+            </ul>
+          </div>
+          <div class="venue-card">
+            <div>
+              <span class="venue-card-label">Hospitality</span>
+              <div class="venue-card-stat">Zero IT friction</div>
+              <p class="venue-card-desc">Guests connect seamlessly across phones and laptops with instant QR device handoff.</p>
+            </div>
+            <div class="venue-card-meta">Branded portal · Device limits · Event passes</div>
+          </div>
+        </div>
+
+        <div id="vpanel-hostels" class="venue-panel" role="tabpanel" aria-labelledby="vtab-hostels" hidden>
+          <div class="venue-copy">
+            <h3>Predictable recurring revenue from every resident.</h3>
+            <p>Replace shared WiFi passwords that leak on day one with individual, device-controlled resident plans.</p>
+            <ul class="clean-list">
+              <li>Group Passes let roommates share a weekly or monthly bundle cleanly</li>
+              <li>Prepaid Customer Wallets enable single-tap renewals without payment friction</li>
+              <li>Automatic bandwidth protection prevents heavy downloads from slowing the building</li>
+            </ul>
+          </div>
+          <div class="venue-card">
+            <div>
+              <span class="venue-card-label">Recurring revenue</span>
+              <div class="venue-card-stat">Weekly &amp; Monthly</div>
+              <p class="venue-card-desc">Convert one-off daily buyers into loyal recurring residents with wallets and VIP perks.</p>
+            </div>
+            <div class="venue-card-meta">Group passes · Prepaid wallets · Monthly billing</div>
+          </div>
+        </div>
+
+        <div id="vpanel-cafes" class="venue-panel" role="tabpanel" aria-labelledby="vtab-cafes" hidden>
+          <div class="venue-copy">
+            <h3>Fast, controlled WiFi that keeps tables turning.</h3>
+            <p>Welcome visitors with a smooth complimentary trial, then seamlessly upsell high-speed work passes.</p>
+            <ul class="clean-list">
+              <li>15-minute free trial locked to one per device with instant paid upgrade</li>
+              <li>Off-peak Happy-Hour pricing to monetize quiet hours automatically</li>
+              <li>Walk-in counter voucher tracking reconciled directly inside your reports</li>
+            </ul>
+          </div>
+          <div class="venue-card">
+            <div>
+              <span class="venue-card-label">Smart conversion</span>
+              <div class="venue-card-stat">Try to Upgrade</div>
+              <p class="venue-card-desc">Welcome every guest with a branded splash page and convert remote workers into paying buyers.</p>
+            </div>
+            <div class="venue-card-meta">Free trial · Happy-Hour plans · Printable posters</div>
+          </div>
+        </div>
+
+        <div id="vpanel-schools" class="venue-panel" role="tabpanel" aria-labelledby="vtab-schools" hidden>
+          <div class="venue-copy">
+            <h3>Structured connectivity for modern campuses.</h3>
+            <p>Manage high-density academic and residential networks with clear bandwidth visibility and dependable uptime.</p>
+            <ul class="clean-list">
+              <li>Centralized multi-building router management and live session control</li>
+              <li>Fair-usage bandwidth policies built for hundreds of simultaneous devices</li>
+              <li>Flexible access models for residents, visitors, and campus events</li>
+            </ul>
+          </div>
+          <div class="venue-card">
+            <div>
+              <span class="venue-card-label">High density</span>
+              <div class="venue-card-stat">TB-scale analytics</div>
+              <p class="venue-card-desc">Monitor bandwidth across every building and keep campus connectivity fast during peak hours.</p>
+            </div>
+            <div class="venue-card-meta">Multi-building · Smart bandwidth · Live diagnostics</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Multi-Country Revenue Estimator -->
     <section id="calculator" class="section" aria-labelledby="calc-title">
       <div class="container">
         <header class="section-head section-head-center">
-          <p class="eyebrow">Revenue estimator</p>
-          <h2 id="calc-title" class="section-title">See what your bandwidth can earn.</h2>
-          <p class="section-body">Adjust daily active buyers and average pass price to estimate your monthly recurring WiFi revenue.</p>
+          <span class="kicker">Revenue estimator</span>
+          <h2 id="calc-title" class="section-title">Estimate your network revenue.</h2>
+          <p class="section-body">Choose your market and adjust daily paying users to see projected monthly recurring revenue.</p>
         </header>
         <div class="calc-card">
           <div class="calc-controls">
             <div>
-              <div class="calc-field-head">
-                <label for="calc-country">Country / Currency</label>
-              </div>
+              <div class="calc-field-head"><label for="calc-country">Country &amp; currency</label></div>
               <select id="calc-country" class="calc-select" aria-label="Select country and currency">
                 <option value="USD" selected>United States (USD $)</option>
                 <option value="GBP">United Kingdom (GBP £)</option>
@@ -684,215 +543,117 @@
             <p class="calc-output-sub">Automated 24/7 collection directly into your AirPairy wallet.</p>
             <div class="calc-output-foot">
               <span>Annual run-rate <strong id="calc-annual">$86,400</strong></span>
-              <span>Est. sessions/mo <strong id="calc-sessions">3,600</strong></span>
+              <span>Sessions/mo <strong id="calc-sessions">3,600</strong></span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="security" class="section section-navy" aria-labelledby="security-title">
-      <div class="container">
-        <div class="security-grid">
-          <header class="section-head security-lead">
-            <span class="security-badge" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
-                stroke-linejoin="round">
-                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-                <path d="m9 12 2 2 4-4" />
-              </svg>
-            </span>
-            <p class="eyebrow">Security</p>
-            <h2 id="security-title" class="section-title">Remote access, locked down by default.</h2>
-            <p class="section-body">Every router maintains a dedicated encrypted tunnel to AirPairy. No
-              exposed ports, no public admin interfaces, and bank-grade payout protection.</p>
-          </header>
-          <ul class="security-points">
-            <li class="spoint">
-              <h3>Dedicated encrypted tunnel per router</h3>
-              <p>Management and authentication traffic flows strictly inside private encrypted tunnels, staying isolated
-                even over untrusted or shared ISP links.</p>
-            </li>
-            <li class="spoint">
-              <h3>Payout guardrails &amp; OTP verification</h3>
-              <p>Restrict withdrawals to pre-verified payout accounts with an automatic 24-hour cooldown on new
-                destinations and one-time verification on every payout.</p>
-            </li>
-            <li class="spoint">
-              <h3>Multi-tenant isolation &amp; audit trail</h3>
-              <p>Every organization's routers, customer data, and financial ledger are strictly isolated, backed by a
-                complete security activity log.</p>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section id="why" class="section" aria-labelledby="why-title">
+    <!-- Clean Pricing -->
+    <section id="pricing" class="section section-slate" aria-labelledby="pricing-title">
       <div class="container">
         <header class="section-head section-head-center">
-          <p class="eyebrow">Why AirPairy</p>
-          <h2 id="why-title" class="section-title">Less manual overhead. More uptime.</h2>
-          <p class="section-body">Built for operators who want reliable recurring WiFi revenue without managing complex
-            servers or driving site to site.</p>
-        </header>
-        <div class="compare-wrap">
-          <table class="compare-table" aria-label="Operating a WiFi network before and with AirPairy">
-            <thead>
-              <tr>
-                <th scope="col">Traditional setup</th>
-                <th scope="col">With AirPairy</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Manual cash handling and hand-written access codes</td>
-                <td>Automated digital checkout with instant session activation</td>
-              </tr>
-              <tr>
-                <td>On-site visits required for routine router changes</td>
-                <td>Manage plans, bandwidth limits, and router settings from anywhere</td>
-              </tr>
-              <tr>
-                <td>Limited visibility into per-location earnings</td>
-                <td>Live revenue, fees, expenses, and bandwidth per site</td>
-              </tr>
-              <tr>
-                <td>Unused time lost on pre-generated voucher cards</td>
-                <td>Session duration starts at first login, never at purchase</td>
-              </tr>
-              <tr>
-                <td>Exposed ports and expensive static IP addresses</td>
-                <td>Private encrypted tunnels with zero open ports</td>
-              </tr>
-              <tr>
-                <td>Fragmented spreadsheets and manual reconciliation</td>
-                <td>Unified wallet ledger, audit logs, and one-click PDF/CSV exports</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <section id="pricing" class="section section-white" aria-labelledby="pricing-title">
-      <div class="container">
-        <header class="section-head section-head-center">
-          <p class="eyebrow">Pricing</p>
-          <h2 id="pricing-title" class="section-title">Start lean. Expand as your fleet grows.</h2>
-          <p class="section-body">Every plan includes cloud authentication, branded captive portals, and encrypted remote management. Add specialized modules from the Feature Store anytime.</p>
+          <span class="kicker">Pricing</span>
+          <h2 id="pricing-title" class="section-title">Start lean. Scale without limits.</h2>
+          <p class="section-body">Every plan includes cloud authentication, branded captive portals, and encrypted remote management.</p>
         </header>
         <div class="pricing-grid">
           <article class="pcard">
             <div>
-              <div class="pcard-top"><h3>Starter</h3></div>
-              <p class="pcard-desc">For single-site hotspots, cafés, and small guest networks launching fast.</p>
-              <div class="pcard-price"><strong>7-day free trial</strong><span>then simple monthly billing</span></div>
+              <h3>Starter</h3>
+              <p class="pcard-desc">For single-site hotspots, cafés, and guest networks launching fast.</p>
+              <div class="pcard-price"><strong>7-day free trial</strong><span>Simple monthly billing after trial</span></div>
               <ul class="pcard-list">
-                <li><span class="venue-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 13 4 4L19 7"/></svg></span>Zero-touch automated router setup</li>
-                <li><span class="venue-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 13 4 4L19 7"/></svg></span>Branded captive portal &amp; instant checkout</li>
-                <li><span class="venue-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 13 4 4L19 7"/></svg></span>Bulk voucher batches &amp; live session control</li>
-                <li><span class="venue-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 13 4 4L19 7"/></svg></span>Protected wallet &amp; revenue reports</li>
+                <li>Zero-touch automated router setup</li>
+                <li>Branded captive portal and instant checkout</li>
+                <li>Bulk voucher sheets and thermal receipt printing</li>
+                <li>Protected wallet and financial reporting</li>
               </ul>
             </div>
-            <a href="https://app.airpairy.com/login" class="btn btn-light">Start free trial</a>
+            <a href="https://app.airpairy.com/login" class="btn btn-outline">Start free trial</a>
           </article>
 
           <article class="pcard is-featured">
             <div>
-              <div class="pcard-top"><h3>Growth</h3><span class="pcard-badge">Most popular</span></div>
+              <h3>Growth</h3>
               <p class="pcard-desc">For multi-site operators, hotels, and hostels maximizing recurring revenue.</p>
-              <div class="pcard-price"><strong>Modular</strong><span>unlock add-ons on demand</span></div>
+              <div class="pcard-price"><strong>Modular</strong><span>Unlock add-ons on demand</span></div>
               <ul class="pcard-list">
-                <li><span class="venue-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 13 4 4L19 7"/></svg></span>Everything in Starter across multiple locations</li>
-                <li><span class="venue-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 13 4 4L19 7"/></svg></span>Full access to the 18+ module Feature Store</li>
-                <li><span class="venue-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 13 4 4L19 7"/></svg></span>Loyalty streaks, Prepaid Wallets &amp; Smart Speed Control</li>
-                <li><span class="venue-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 13 4 4L19 7"/></svg></span>Multi-ISP Backup &amp; full remote management</li>
+                <li>Everything in Starter across multiple locations</li>
+                <li>Full access to the modular Feature Store</li>
+                <li>Loyalty streaks, Prepaid Wallets, and Smart Speed Control</li>
+                <li>Monthly Home &amp; Office broadband billing</li>
               </ul>
             </div>
-            <a href="https://app.airpairy.com/login" class="btn btn-primary">Get started now</a>
+            <a href="https://app.airpairy.com/login" class="btn btn-white">Get started</a>
           </article>
 
           <article class="pcard">
             <div>
-              <div class="pcard-top"><h3>Enterprise</h3></div>
-              <p class="pcard-desc">For large campuses, hospitality chains, and high-density regional fleets.</p>
-              <div class="pcard-price"><strong>Custom</strong><span>volume fleet pricing</span></div>
+              <h3>Enterprise</h3>
+              <p class="pcard-desc">For large campuses, hospitality chains, and regional fleets.</p>
+              <div class="pcard-price"><strong>Custom</strong><span>Volume fleet pricing</span></div>
               <ul class="pcard-list">
-                <li><span class="venue-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 13 4 4L19 7"/></svg></span>Unlimited routers &amp; cross-site roaming</li>
-                <li><span class="venue-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 13 4 4L19 7"/></svg></span>Dedicated onboarding &amp; migration engineers</li>
-                <li><span class="venue-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 13 4 4L19 7"/></svg></span>Custom portal branding &amp; installable guest web app</li>
-                <li><span class="venue-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 13 4 4L19 7"/></svg></span>Priority 24/7 engineering support</li>
+                <li>Unlimited routers and cross-site roaming</li>
+                <li>Dedicated onboarding and migration engineers</li>
+                <li>Custom portal branding and installable web app</li>
+                <li>Priority 24/7 engineering support</li>
               </ul>
             </div>
-            <button type="button" class="btn btn-light" data-open-demo>Talk to sales</button>
+            <button type="button" class="btn btn-outline" data-open-demo>Talk to sales</button>
           </article>
         </div>
-        <p class="pricing-note">No credit card required to start · Free onboarding assistance included.</p>
+        <p class="pricing-note">No credit card required to start. Free onboarding assistance included.</p>
       </div>
     </section>
 
+    <!-- Minimal Hairline FAQ -->
     <section id="faq" class="section" aria-labelledby="faq-title">
       <div class="container faq-grid">
         <header class="section-head">
-          <p class="eyebrow">FAQ</p>
+          <span class="kicker">Support</span>
           <h2 id="faq-title" class="section-title">Questions, answered.</h2>
-          <p class="section-body">Have a specific deployment in mind? <a href="https://wa.me/15755157230"
-              target="_blank" rel="noopener" class="text-link">Talk to our team</a> and get a direct response.</p>
+          <p class="section-body">Planning a larger deployment? <button type="button" class="cta-link" style="padding:0;min-height:auto" data-open-demo>Talk to our team <span aria-hidden="true">›</span></button></p>
         </header>
         <div class="faq-list">
           <details>
             <summary>What do I need to get started?</summary>
-            <p>A compatible hotspot router with an active internet connection and a payout account. AirPairy handles cloud authentication,
-              payment processing, and your branded captive portal with zero servers to maintain.</p>
+            <p>A compatible commercial hotspot router with an active internet connection and a payout account. AirPairy handles cloud authentication, payment processing, and your branded captive portal with zero servers to maintain.</p>
           </details>
           <details>
             <summary>How do guests and customers pay?</summary>
-            <p>Directly on your branded captive portal using instant digital and mobile payments, prepaid customer
-              wallets, or printed access codes. Sessions activate automatically the moment payment clears.</p>
+            <p>Directly on your branded captive portal using instant digital and mobile payments, prepaid customer wallets, or printed access codes. Sessions activate automatically the moment payment clears.</p>
           </details>
           <details>
             <summary>Do returning users have to log in again?</summary>
-            <p>No. Devices reconnect automatically for the duration of their pass, and access time starts counting from
-              first login rather than the time of purchase.</p>
+            <p>No. Devices reconnect automatically for the duration of their pass, and access time starts counting from first login rather than the time of purchase.</p>
           </details>
           <details>
             <summary>Can I manage routers across multiple locations remotely?</summary>
-            <p>Yes. Every router connects to AirPairy over an encrypted private tunnel, giving you live telemetry,
-              configuration updates, and full remote management behind any firewall.</p>
+            <p>Yes. Every router connects to AirPairy over a dedicated encrypted tunnel, giving you live telemetry, configuration updates, and full remote management behind any firewall.</p>
           </details>
           <details>
             <summary>How do payouts work?</summary>
-            <p>All revenue settles into your AirPairy wallet with a complete transaction ledger. Withdraw to your
-              verified payout accounts anytime, protected by one-time security verification.</p>
+            <p>All revenue settles into your AirPairy wallet with a complete transaction ledger. Withdraw to your verified payout accounts anytime, protected by one-time security verification.</p>
           </details>
           <details>
             <summary>Which routers are supported?</summary>
-            <p>AirPairy works with industry-standard commercial hotspot routers, from compact access points to
-              high-capacity multi-building gateways. Provisioning takes one quick setup step.</p>
+            <p>AirPairy works with industry-standard commercial hotspot routers, from compact access points to high-capacity multi-building gateways. Provisioning takes one quick setup step.</p>
           </details>
         </div>
       </div>
     </section>
 
-    <section id="cta" aria-labelledby="cta-title">
-      <div class="cta-card">
-        <h2 id="cta-title" class="section-title">Ready to launch your WiFi network?</h2>
-        <p class="section-body">Create your workspace, connect your first router in minutes, and start monetizing your
-          bandwidth today.</p>
-        <div class="cta-actions">
-          <a href="https://app.airpairy.com/login" class="btn btn-primary btn-lg">
-            Get started
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-              stroke-linejoin="round" class="icon-arrow" aria-hidden="true">
-              <path d="M5 12h14" />
-              <path d="m12 5 7 7-7 7" />
-            </svg>
-          </a>
-          <button type="button" class="btn btn-light btn-lg" data-open-demo>
-            <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>
-            Request a demo
-          </button>
+    <!-- Full-Bleed Deep Navy Closing Band -->
+    <section class="closing-band" aria-labelledby="cta-title">
+      <div class="container">
+        <span class="kicker">Get started</span>
+        <h2 id="cta-title">Ready to launch your WiFi network?</h2>
+        <p>Create your workspace, connect your first router in minutes, and start monetizing your bandwidth today.</p>
+        <div class="closing-actions">
+          <a href="https://app.airpairy.com/login" class="btn btn-white btn-lg">Get started</a>
+          <button type="button" class="cta-link cta-link-light" data-open-demo>Request a demo <span aria-hidden="true">›</span></button>
         </div>
       </div>
     </section>
@@ -903,33 +664,28 @@
       <div class="footer-grid">
         <div class="footer-brandblock">
           <a href="/" aria-label="AirPairy home" class="brand">
-            <span class="brand-mark" aria-hidden="true">
-              <img src="assets/img/favicon.svg" alt="" width="34" height="34">
-            </span>
+            <span class="brand-mark" aria-hidden="true"><img src="assets/img/favicon.svg" alt="" width="28" height="28"></span>
             <span class="brand-name">AirPairy</span>
           </a>
-          <p class="footer-tag">The operating system for paid WiFi. Cloud billing, branded captive portals, and remote fleet control for modern venues.</p>
-          <div class="status-pill"><span class="live-dot" aria-hidden="true"></span>All systems operational</div>
+          <p class="footer-tag">The operating system for paid WiFi. Cloud billing, branded captive portals, and remote fleet control.</p>
         </div>
         <div class="footer-cols">
           <div class="footer-col">
             <h3>Product</h3>
             <ul>
               <li><a href="#features">Platform</a></li>
-              <li><a href="#solutions">Solutions</a></li>
-              <li><a href="#preview">Product preview</a></li>
+              <li><a href="#preview">Analytics</a></li>
+              <li><a href="#solutions">Venues</a></li>
               <li><a href="#calculator">Revenue estimator</a></li>
               <li><a href="#pricing">Pricing</a></li>
             </ul>
           </div>
           <div class="footer-col">
-            <h3>Resources</h3>
+            <h3>Account</h3>
             <ul>
-              <li><a href="#how">How it works</a></li>
-              <li><a href="#security">Security</a></li>
-              <li><a href="#why">Why AirPairy</a></li>
-              <li><a href="#faq">FAQ</a></li>
               <li><a href="https://app.airpairy.com/login">Sign in</a></li>
+              <li><a href="https://app.airpairy.com/login">Start free trial</a></li>
+              <li><a href="#faq">FAQ</a></li>
             </ul>
           </div>
           <div class="footer-col">
@@ -949,22 +705,22 @@
     </div>
   </footer>
 
-  <!-- Native HTML Dialog: Request a Demo / Quote -->
+  <!-- Native HTML Dialog: Request a Demo -->
   <dialog id="demo-dialog" class="demo-dialog" aria-labelledby="demo-title">
     <div class="demo-dialog-inner">
       <div class="demo-dialog-head">
         <div>
           <h2 id="demo-title">Request a live demo</h2>
-          <p>Tell us a little about your deployment and we&apos;ll connect you directly with our onboarding team.</p>
+          <p>Share a few details about your deployment and we&apos;ll connect you directly with our team.</p>
         </div>
         <button type="button" class="demo-close" id="demo-close" aria-label="Close dialog">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
         </button>
       </div>
       <form id="demo-form" class="demo-form">
         <div class="demo-field">
           <label for="demo-name">Your name or company</label>
-          <input id="demo-name" class="demo-input" type="text" required placeholder="e.g. Alex Carter · Skyline Hospitality">
+          <input id="demo-name" class="demo-input" type="text" required placeholder="e.g. Alex Carter, Skyline Hospitality">
         </div>
         <div class="demo-field">
           <label for="demo-venue">Venue type</label>
@@ -978,29 +734,21 @@
           </select>
         </div>
         <div class="demo-field">
-          <label for="demo-sites">Number of locations / routers</label>
+          <label for="demo-sites">Number of locations</label>
           <select id="demo-sites" class="demo-input">
-            <option value="1 site">1 location</option>
-            <option value="2–5 sites">2–5 locations</option>
-            <option value="6–20 sites">6–20 locations</option>
-            <option value="20+ sites">20+ locations</option>
+            <option value="1 location">1 location</option>
+            <option value="2 to 5 locations">2 to 5 locations</option>
+            <option value="6 to 20 locations">6 to 20 locations</option>
+            <option value="20+ locations">20+ locations</option>
           </select>
         </div>
         <div class="demo-actions">
-          <button type="button" class="btn btn-light btn-sm" id="demo-cancel">Cancel</button>
-          <button type="submit" class="btn btn-primary btn-sm">Continue to sales chat →</button>
+          <button type="button" class="btn btn-outline btn-sm" id="demo-cancel">Cancel</button>
+          <button type="submit" class="btn btn-primary btn-sm">Continue to sales</button>
         </div>
       </form>
     </div>
   </dialog>
-
-  <!-- Shared WhatsApp glyph, referenced by <use>. -->
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-    <symbol id="wa" viewBox="0 0 24 24">
-      <path fill="currentColor"
-        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.497.1-.198.05-.371-.025-.52-.074-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413" />
-    </symbol>
-  </svg>
 
   <script src="assets/vendor/gsap.min.js" defer></script>
   <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
@@ -1013,5 +761,4 @@
   </script>
   <script type="module" src="assets/js/main.js"></script>
 </body>
-
 </html>

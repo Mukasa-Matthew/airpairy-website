@@ -95,7 +95,7 @@ window.matchMedia(DESKTOP).addEventListener("change", (e) => {
 function buildReveals() {
   if (reduced) return;
   mm.add("all", () => {
-    const groups = [".section-head", ".metric-cell", ".step", ".bcard", ".mock-figure", ".spoint", ".compare-wrap", ".faq-list details", ".cta-card"];
+    const groups = [".section-head", ".precision-cell", ".promo-tile", ".launch-step", ".mock-figure", ".pcard", ".faq-list details", ".closing-band .container"];
     groups.forEach((selector) => {
       const items = gsap.utils.toArray(selector);
       if (!items.length) return;
@@ -134,26 +134,50 @@ function wireTablist(tabSelector, panelSelector) {
 wireTablist(".venue-tab", ".venue-panel");
 wireTablist(".preview-tab", ".preview-pane");
 
+// ---------- Interactive Guest Phone Portal & Global Currency Sync ----------
+const phonePlans = [...document.querySelectorAll("[data-phone-plan]")];
+const phoneCta = document.getElementById("phone-cta");
+let selectedPhoneTier = "medium";
+
+const refreshPhoneCta = () => {
+  if (!phoneCta) return;
+  const activeBtn = phonePlans.find((b) => b.getAttribute("data-phone-plan") === selectedPhoneTier);
+  const priceLabel = activeBtn?.querySelector("[data-sample-tier]")?.textContent?.trim() || "$2.50";
+  phoneCta.textContent = `Pay ${priceLabel} & Connect`;
+};
+
+phonePlans.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    selectedPhoneTier = btn.getAttribute("data-phone-plan") || "medium";
+    phonePlans.forEach((b) => {
+      const on = b === btn;
+      b.classList.toggle("is-selected", on);
+      b.setAttribute("aria-pressed", String(on));
+    });
+    refreshPhoneCta();
+  });
+});
+
 // ---------- Live Revenue Estimator (Multi-Country / Currency) ----------
 const countrySelect = document.getElementById("calc-country");
 const usersInput = document.getElementById("calc-users");
 const priceInput = document.getElementById("calc-price");
 if (usersInput && priceInput && countrySelect) {
   const CURRENCIES = {
-    USD: { prefix: "$", decimals: 2, min: 0.5, max: 10, step: 0.5, def: 2 },
-    GBP: { prefix: "£", decimals: 2, min: 0.5, max: 8, step: 0.5, def: 2 },
-    EUR: { prefix: "€", decimals: 2, min: 0.5, max: 10, step: 0.5, def: 2 },
-    CAD: { prefix: "CA$", decimals: 2, min: 0.5, max: 12, step: 0.5, def: 2.5 },
-    AUD: { prefix: "A$", decimals: 2, min: 0.5, max: 12, step: 0.5, def: 3 },
-    UGX: { prefix: "UGX ", decimals: 0, min: 500, max: 20000, step: 500, def: 1500 },
-    KES: { prefix: "KES ", decimals: 0, min: 20, max: 1000, step: 20, def: 100 },
-    TZS: { prefix: "TZS ", decimals: 0, min: 500, max: 15000, step: 500, def: 1500 },
-    RWF: { prefix: "RWF ", decimals: 0, min: 200, max: 8000, step: 200, def: 500 },
-    NGN: { prefix: "₦", decimals: 0, min: 200, max: 10000, step: 200, def: 1000 },
-    ZAR: { prefix: "R", decimals: 0, min: 5, max: 150, step: 5, def: 25 },
-    GHS: { prefix: "₵", decimals: 0, min: 2, max: 100, step: 2, def: 15 },
-    INR: { prefix: "₹", decimals: 0, min: 10, max: 500, step: 10, def: 50 },
-    AED: { prefix: "AED ", decimals: 0, min: 2, max: 40, step: 2, def: 10 },
+    USD: { prefix: "$", decimals: 2, min: 0.5, max: 10, step: 0.5, def: 2, tiers: { small: 1, medium: 2.5, large: 9 }, bal: 4820 },
+    GBP: { prefix: "£", decimals: 2, min: 0.5, max: 8, step: 0.5, def: 2, tiers: { small: 1, medium: 2, large: 7.5 }, bal: 3940 },
+    EUR: { prefix: "€", decimals: 2, min: 0.5, max: 10, step: 0.5, def: 2, tiers: { small: 1, medium: 2.5, large: 8.5 }, bal: 4410 },
+    CAD: { prefix: "CA$", decimals: 2, min: 0.5, max: 12, step: 0.5, def: 2.5, tiers: { small: 1.5, medium: 3, large: 11 }, bal: 6250 },
+    AUD: { prefix: "A$", decimals: 2, min: 0.5, max: 12, step: 0.5, def: 3, tiers: { small: 1.5, medium: 3.5, large: 12 }, bal: 6890 },
+    UGX: { prefix: "UGX ", decimals: 0, min: 500, max: 20000, step: 500, def: 1500, tiers: { small: 500, medium: 1000, large: 5000 }, bal: 4850000 },
+    KES: { prefix: "KES ", decimals: 0, min: 20, max: 1000, step: 20, def: 100, tiers: { small: 30, medium: 80, large: 350 }, bal: 185000 },
+    TZS: { prefix: "TZS ", decimals: 0, min: 500, max: 15000, step: 500, def: 1500, tiers: { small: 500, medium: 1500, large: 6000 }, bal: 3900000 },
+    RWF: { prefix: "RWF ", decimals: 0, min: 200, max: 8000, step: 200, def: 500, tiers: { small: 300, medium: 600, large: 2500 }, bal: 1950000 },
+    NGN: { prefix: "₦", decimals: 0, min: 200, max: 10000, step: 200, def: 1000, tiers: { small: 300, medium: 1000, large: 4000 }, bal: 2450000 },
+    ZAR: { prefix: "R", decimals: 0, min: 5, max: 150, step: 5, def: 25, tiers: { small: 10, medium: 25, large: 95 }, bal: 42500 },
+    GHS: { prefix: "₵", decimals: 0, min: 2, max: 100, step: 2, def: 15, tiers: { small: 5, medium: 15, large: 60 }, bal: 28400 },
+    INR: { prefix: "₹", decimals: 0, min: 10, max: 500, step: 10, def: 50, tiers: { small: 20, medium: 50, large: 200 }, bal: 164000 },
+    AED: { prefix: "AED ", decimals: 0, min: 2, max: 40, step: 2, def: 10, tiers: { small: 5, medium: 10, large: 35 }, bal: 17600 },
   };
   const usersOut = document.getElementById("calc-users-out");
   const priceOut = document.getElementById("calc-price-out");
@@ -176,6 +200,14 @@ if (usersInput && priceInput && countrySelect) {
       const q2 = cfg.min + (cfg.max - cfg.min) * 0.5;
       priceScale.innerHTML = [cfg.min, q1, q2, cfg.max].map((v) => `<span>${fmtUnit(v, cfg)}</span>`).join("");
     }
+    document.querySelectorAll("[data-sample-tier]").forEach((el) => {
+      const tier = el.getAttribute("data-sample-tier");
+      if (tier && cfg.tiers[tier] != null) el.textContent = fmtUnit(cfg.tiers[tier], cfg);
+    });
+    document.querySelectorAll("[data-sample-balance]").forEach((el) => {
+      el.textContent = cfg.decimals ? `${cfg.prefix}${cfg.bal.toLocaleString("en-US")}.00` : fmtTotal(cfg.bal, cfg);
+    });
+    refreshPhoneCta();
     updateCalc();
   };
 
